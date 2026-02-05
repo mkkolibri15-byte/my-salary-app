@@ -1,1 +1,3 @@
-fastapi, uvicorn, pydantic
+fastapi
+uvicorn[standard]
+pydantic
